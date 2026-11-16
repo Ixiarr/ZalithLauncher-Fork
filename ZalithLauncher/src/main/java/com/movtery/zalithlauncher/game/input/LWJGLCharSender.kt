@@ -101,6 +101,8 @@ object LWJGLCharSender : CharacterSenderStrategy {
             MotionEvent.BUTTON_PRIMARY -> LwjglGlfwKeycode.GLFW_MOUSE_BUTTON_LEFT
             MotionEvent.BUTTON_SECONDARY, MotionEvent.BUTTON_STYLUS_SECONDARY -> LwjglGlfwKeycode.GLFW_MOUSE_BUTTON_RIGHT
             MotionEvent.BUTTON_TERTIARY -> LwjglGlfwKeycode.GLFW_MOUSE_BUTTON_MIDDLE
+            MotionEvent.BUTTON_BACK -> LwjglGlfwKeycode.GLFW_MOUSE_BUTTON_4
+            MotionEvent.BUTTON_FORWARD -> LwjglGlfwKeycode.GLFW_MOUSE_BUTTON_5
             else -> null
         }
     }
